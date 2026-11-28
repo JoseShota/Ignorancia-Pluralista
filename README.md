@@ -1,6 +1,9 @@
 # Ignorancia pluralista en grupos de 3
 
-Experimento de laboratorio programado en **oTree 5** (Python) para medir la **ignorancia pluralista**: cuando las personas expresan en público una opinión distinta de la que tienen en privado porque creen que la mayoría piensa diferente. Es parte de mi tesina de maestría.
+Experimento de laboratorio programado en **oTree 5** (Python) para medir la **ignorancia pluralista**: cuando las personas expresan en público una opinión distinta de la que tienen en privado porque creen que la mayoría piensa diferente. Es el experimento detrás de mis dos tesis en el CIDE. Para la tesina de maestría lo corrí y analicé con 54 participantes.
+
+- Tesis de licenciatura (2023, mención honorífica): [*La probabilidad de la ignorancia pluralista en grupos pequeños: un diseño experimental*](http://hdl.handle.net/11651/5615)
+- Tesina de maestría (2024): [*Cuando la idea común no es la realidad: un estudio empírico sobre la probabilidad de la ignorancia pluralista*](http://hdl.handle.net/11651/6182)
 
 ## Diseño
 
@@ -44,7 +47,7 @@ Este repositorio contiene solo el código del experimento, sin datos de particip
 
 ## English summary
 
-A lab experiment written in **oTree 5** (Python) that measures **pluralistic ignorance**: people publicly stating an opinion they don't privately hold because they believe the majority disagrees with them. It was part of my master's thesis.
+A lab experiment written in **oTree 5** (Python) that measures **pluralistic ignorance**: people publicly stating an opinion they don't privately hold because they believe the majority disagrees with them. It is the experiment behind both my theses at CIDE ([B.A., 2023](http://hdl.handle.net/11651/5615); [M.A., 2024](http://hdl.handle.net/11651/6182)); for the M.A. thesis I ran and analyzed it with 54 participants.
 
 Participants first give private opinions on four controversial topics. The app then forms groups of three under three information treatments (high context, low context, no context) based on those answers. Members state their opinion publicly in turn while the other two act as judges, splitting 10 pesos between them and an outsider who shares the judge's view. Beliefs about the others' true opinions are incentivized, and one of five rounds is paid at random.
 
